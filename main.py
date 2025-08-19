@@ -16,10 +16,15 @@ def in_webhook (resp=Body()):
 
    return JSONResponse ({'message': name}, status_code=200)
 
+@app.get('/12')
+def in_func (): 
+    ...   
+    return JSONResponse ({'message': 'Это ручка GET на /12'}, status_code=200)
+
 @app.get('/')
 def in_func (): 
     ...   
-    return JSONResponse ({'message': 'Helo World'}, status_code=200)
+    return JSONResponse ({'message': 'Main Page!'}, status_code=200)
 
 
 
@@ -31,3 +36,4 @@ def in_func ():
 #    print (i['title'], i['pdfUrlMachine'] )
 
 #print (data['documents'][0]['title'])
+
